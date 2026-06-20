@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Alt Text Extractor",
+  "version": "1.0",
+  "description": "Extracts alt text from images on the current page",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "alt_extractor.html",
+    "default_icon": "icon.png"
+  }
+}
